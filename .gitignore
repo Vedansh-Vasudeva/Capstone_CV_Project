@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# YOLO / training outputs
+runs/
+outputs/
+ultralytics_config/
+yolov8n.pt
+
+# Generated datasets and samples
+data/parking/images/
+data/parking/labels/
+samples/
+
+# Local editor files
+.idea/
+.vscode/
+
+# Optional recordings / exports
+*.mp4
